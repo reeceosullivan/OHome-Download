@@ -2,7 +2,7 @@
 
 The finished app to download. This is a private family project, and the app does nothing without your own TV login and home screen.
 
-- Download version 1.1: https://github.com/reeceosullivan/ohome-download/raw/main/ohome.apk
+- Download version 1.2: https://github.com/reeceosullivan/ohome-download/raw/main/ohome.apk
 
 It goes on beside the older O’Home app, so you can try it without losing that one.
 
